@@ -118,6 +118,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "lub",
       welcome: "Witamy w",
       "placeholder-username": "Nazwa użytkownika",
       "placeholder-password": "Hasło",
@@ -1771,6 +1772,29 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Logowanie jednokrotne (OIDC)",
+      active: "Aktywne",
+      description:
+        "Pozwól użytkownikom logować się przez dostawcę OpenID Connect, np. Microsoft Entra ID, Keycloak, Authentik, Okta lub Google.",
+      "redirect-uri": "URI przekierowania",
+      "redirect-uri-help":
+        "Dodaj ten URL do dozwolonych URI przekierowania klienta u swojego dostawcy.",
+      issuer: "URL wystawcy",
+      "client-id": "ID klienta",
+      "client-secret": "Sekret klienta",
+      "client-secret-help": "Pozostaw puste dla klienta publicznego.",
+      scopes: "Zakresy",
+      "button-label": "Tekst przycisku logowania",
+      "default-role": "Rola nowych użytkowników",
+      "auto-provision": "Utwórz konto przy pierwszym logowaniu",
+      "link-by-email":
+        "Łącz istniejących użytkowników po zweryfikowanym e-mailu",
+      "link-by-email-help":
+        "Użytkownik, którego nazwa to e-mail zweryfikowany przez dostawcę, loguje się na swoje istniejące konto.",
+      saved: "Zapisano ustawienia logowania jednokrotnego.",
+      copied: "Skopiowano do schowka.",
+    },
     title: "Bezpieczeństwo",
     multiuser: {
       title: "Tryb wielu użytkowników",

@@ -85,7 +85,7 @@ const {
   simpleSSOEnabled,
   simpleSSOLoginDisabled,
 } = require("../utils/middleware/simpleSSOEnabled");
-const { TemporaryAuthToken } = require("../models/temporaryAuthToken");
+const { temporaryTokenLogin } = require("./sso");
 const { SystemPromptVariables } = require("../models/systemPromptVariables");
 const { isReservedCommand } = require("../utils/chats");
 const { AgentSkillWhitelist } = require("../models/agentSkillWhitelist");
@@ -370,49 +370,7 @@ function systemEndpoints(app) {
     }
   });
 
-  app.get(
-    "/request-token/sso/simple",
-    [simpleSSOEnabled],
-    async (request, response) => {
-      const { token: tempAuthToken } = request.query;
-      const { sessionToken, token, error } =
-        await TemporaryAuthToken.validate(tempAuthToken);
-
-      if (error) {
-        await EventLogs.logEvent("failed_login_invalid_temporary_auth_token", {
-          ip: request.ip || "Unknown IP",
-          multiUserMode: true,
-        });
-        return response.status(401).json({
-          valid: false,
-          token: null,
-          message: `[001] An error occurred while validating the token: ${error}`,
-        });
-      }
-
-      await Telemetry.sendTelemetry(
-        "login_event",
-        { multiUserMode: true },
-        token.user.id
-      );
-      await EventLogs.logEvent(
-        "login_event",
-        {
-          ip: request.ip || "Unknown IP",
-          username: token.user.username || "Unknown user",
-        },
-        token.user.id
-      );
-
-      response.status(200).json({
-        valid: true,
-        // Fetched again so a custom role's permissions are on the user.
-        user: await User.get({ id: token.user.id }),
-        token: sessionToken,
-        message: null,
-      });
-    }
-  );
+  app.get("/request-token/sso/simple", [simpleSSOEnabled], temporaryTokenLogin);
 
   app.post(
     "/system/recover-account",

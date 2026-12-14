@@ -10,6 +10,9 @@ import CTAButton from "@/components/lib/CTAButton";
 import { useTranslation } from "react-i18next";
 import Toggle from "@/components/lib/Toggle";
 import PasswordInput from "@/components/lib/PasswordInput";
+import useUser from "@/hooks/useUser";
+import { isAdmin } from "@/utils/permissions";
+import OIDCSingleSignOn from "./OIDCSingleSignOn";
 import {
   USERNAME_MIN_LENGTH,
   USERNAME_MAX_LENGTH,
@@ -32,9 +35,23 @@ export default function GeneralSecurity() {
         </div>
         <MultiUserMode />
         <PasswordProtection />
+        <SingleSignOn />
       </div>
     </div>
   );
+}
+
+/** OIDC sign in needs multi-user mode, and only admins may configure it. */
+function SingleSignOn() {
+  const { user } = useUser();
+  const [multiUserModeEnabled, setMultiUserModeEnabled] = useState(false);
+
+  useEffect(() => {
+    System.isMultiUserMode().then(setMultiUserModeEnabled);
+  }, []);
+
+  if (!multiUserModeEnabled || !isAdmin(user)) return null;
+  return <OIDCSingleSignOn />;
 }
 
 function MultiUserMode() {

@@ -117,6 +117,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "または",
       welcome: "ようこそ",
       "placeholder-username": "ユーザー名",
       "placeholder-password": "パスワード",
@@ -1743,6 +1744,29 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "シングルサインオン (OIDC)",
+      active: "有効",
+      description:
+        "Microsoft Entra ID、Keycloak、Authentik、Okta、Google などの OpenID Connect プロバイダーでサインインできるようにします。",
+      "redirect-uri": "リダイレクト URI",
+      "redirect-uri-help":
+        "この URL をプロバイダーのクライアントで許可されたリダイレクト URI に追加してください。",
+      issuer: "発行者 URL",
+      "client-id": "クライアント ID",
+      "client-secret": "クライアントシークレット",
+      "client-secret-help":
+        "パブリッククライアントの場合は空欄のままにしてください。",
+      scopes: "スコープ",
+      "button-label": "ログインボタンのテキスト",
+      "default-role": "新規ユーザーのロール",
+      "auto-provision": "初回サインイン時にアカウントを作成",
+      "link-by-email": "確認済みメールで既存ユーザーと紐付け",
+      "link-by-email-help":
+        "ユーザー名がプロバイダーで確認済みのメールアドレスと一致するユーザーは、既存のアカウントにサインインします。",
+      saved: "シングルサインオンの設定を保存しました。",
+      copied: "クリップボードにコピーしました。",
+    },
     title: "セキュリティ",
     multiuser: {
       title: "マルチユーザーモード",

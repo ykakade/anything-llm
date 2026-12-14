@@ -118,6 +118,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "sau",
       welcome: "Bine ai venit la",
       "placeholder-username": "Nume utilizator",
       "placeholder-password": "Parolă",
@@ -1775,6 +1776,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Autentificare unică (OIDC)",
+      active: "Activ",
+      description:
+        "Permite utilizatorilor să se autentifice cu un furnizor OpenID Connect precum Microsoft Entra ID, Keycloak, Authentik, Okta sau Google.",
+      "redirect-uri": "URI de redirecționare",
+      "redirect-uri-help":
+        "Adaugă acest URL la URI-urile de redirecționare permise ale clientului la furnizorul tău.",
+      issuer: "URL emitent",
+      "client-id": "ID client",
+      "client-secret": "Secret client",
+      "client-secret-help": "Lasă gol pentru un client public.",
+      scopes: "Domenii",
+      "button-label": "Textul butonului de autentificare",
+      "default-role": "Rol pentru utilizatorii noi",
+      "auto-provision": "Creează un cont la prima autentificare",
+      "link-by-email": "Leagă utilizatorii existenți prin e-mail verificat",
+      "link-by-email-help":
+        "Un utilizator al cărui nume este e-mailul verificat de furnizor se autentifică în contul său existent.",
+      saved: "Setările de autentificare unică au fost salvate.",
+      copied: "Copiat în clipboard.",
+    },
     title: "Securitate",
     multiuser: {
       title: "Mod multi-utilizator",

@@ -182,6 +182,7 @@ export default function MultiUserAuth() {
   const [showRecoveryForm, setShowRecoveryForm] = useState(false);
   const [showResetPasswordForm, setShowResetPasswordForm] = useState(false);
   const [customAppName, setCustomAppName] = useState(null);
+  const [oidc, setOidc] = useState({ enabled: false, buttonLabel: null });
 
   const {
     isOpen: isRecoveryCodeModalOpen,
@@ -273,6 +274,15 @@ export default function MultiUserAuth() {
     fetchCustomAppName();
   }, []);
 
+  useEffect(() => {
+    System.keys().then((settings) => {
+      setOidc({
+        enabled: !!settings?.OIDCEnabled,
+        buttonLabel: settings?.OIDCButtonLabel,
+      });
+    });
+  }, []);
+
   if (showRecoveryForm) {
     return (
       <RecoveryForm
@@ -341,6 +351,23 @@ export default function MultiUserAuth() {
               ? t("login.multi-user.validating")
               : t("login.multi-user.login")}
           </button>
+          {oidc.enabled && (
+            <div className="w-full !ml-0 flex flex-col gap-y-4">
+              <div className="flex items-center gap-x-3 w-full">
+                <div className="h-px flex-1 bg-zinc-700 light:bg-slate-300" />
+                <span className="text-zinc-400 light:text-zinc-600 text-xs uppercase">
+                  {t("login.multi-user.or")}
+                </span>
+                <div className="h-px flex-1 bg-zinc-700 light:bg-slate-300" />
+              </div>
+              <a
+                href={paths.sso.oidc()}
+                className="flex items-center justify-center text-zinc-200 light:text-slate-950 border border-zinc-600 light:border-slate-400 hover:bg-zinc-800 light:hover:bg-slate-200 text-sm font-semibold rounded-lg h-[34px] w-full"
+              >
+                {oidc.buttonLabel}
+              </a>
+            </div>
+          )}
           <button
             type="button"
             className="text-zinc-200 light:text-zinc-600 hover:text-sky-300 light:hover:text-sky-600 hover:underline text-sm flex gap-x-1"

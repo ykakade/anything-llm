@@ -118,6 +118,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "of",
       welcome: "Welkom bij",
       "placeholder-username": "Gebruikersnaam",
       "placeholder-password": "Wachtwoord",
@@ -1768,6 +1769,29 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Single Sign-On (OIDC)",
+      active: "Actief",
+      description:
+        "Laat gebruikers inloggen met een OpenID Connect-provider zoals Microsoft Entra ID, Keycloak, Authentik, Okta of Google.",
+      "redirect-uri": "Redirect-URI",
+      "redirect-uri-help":
+        "Voeg deze URL toe aan de toegestane redirect-URI's van de client bij je provider.",
+      issuer: "Issuer-URL",
+      "client-id": "Client-ID",
+      "client-secret": "Clientgeheim",
+      "client-secret-help": "Laat leeg voor een publieke client.",
+      scopes: "Scopes",
+      "button-label": "Tekst van inlogknop",
+      "default-role": "Rol voor nieuwe gebruikers",
+      "auto-provision": "Account aanmaken bij eerste aanmelding",
+      "link-by-email":
+        "Bestaande gebruikers koppelen via geverifieerd e-mailadres",
+      "link-by-email-help":
+        "Een gebruiker wiens gebruikersnaam het door de provider geverifieerde e-mailadres is, logt in op zijn bestaande account.",
+      saved: "Single Sign-On-instellingen opgeslagen.",
+      copied: "Gekopieerd naar klembord.",
+    },
     title: "Veiligheid",
     multiuser: {
       title: "Multi-Gebruikersmodus",

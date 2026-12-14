@@ -118,6 +118,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "hoặc",
       welcome: "Chào mừng đến với",
       "placeholder-username": "Tên người dùng",
       "placeholder-password": "Mật khẩu",
@@ -1752,6 +1753,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Đăng nhập một lần (OIDC)",
+      active: "Đang bật",
+      description:
+        "Cho phép người dùng đăng nhập bằng nhà cung cấp OpenID Connect như Microsoft Entra ID, Keycloak, Authentik, Okta hoặc Google.",
+      "redirect-uri": "URI chuyển hướng",
+      "redirect-uri-help":
+        "Thêm URL này vào danh sách URI chuyển hướng được phép của client tại nhà cung cấp.",
+      issuer: "URL nhà phát hành",
+      "client-id": "Client ID",
+      "client-secret": "Client secret",
+      "client-secret-help": "Để trống nếu là client công khai.",
+      scopes: "Phạm vi",
+      "button-label": "Nội dung nút đăng nhập",
+      "default-role": "Vai trò cho người dùng mới",
+      "auto-provision": "Tạo tài khoản ở lần đăng nhập đầu tiên",
+      "link-by-email": "Liên kết người dùng hiện có qua email đã xác minh",
+      "link-by-email-help":
+        "Người dùng có tên đăng nhập là email đã được nhà cung cấp xác minh sẽ đăng nhập vào tài khoản hiện có.",
+      saved: "Đã lưu cài đặt đăng nhập một lần.",
+      copied: "Đã sao chép vào bộ nhớ tạm.",
+    },
     title: "Bảo mật",
     multiuser: {
       title: "Chế độ Đa Người dùng",

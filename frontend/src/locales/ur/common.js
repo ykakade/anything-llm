@@ -125,6 +125,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "یا",
       welcome: "خوش آمدید",
       "placeholder-username": "صارف نام",
       "placeholder-password": "پاس ورڈ",
@@ -1420,6 +1421,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "سنگل سائن آن (OIDC)",
+      active: "فعال",
+      description:
+        "صارفین کو Microsoft Entra ID، Keycloak، Authentik، Okta یا Google جیسے OpenID Connect فراہم کنندہ سے سائن ان کرنے دیں۔",
+      "redirect-uri": "ری ڈائریکٹ URI",
+      "redirect-uri-help":
+        "اس URL کو اپنے فراہم کنندہ میں کلائنٹ کے اجازت یافتہ ری ڈائریکٹ URIs میں شامل کریں۔",
+      issuer: "جاری کنندہ URL",
+      "client-id": "کلائنٹ ID",
+      "client-secret": "کلائنٹ سیکرٹ",
+      "client-secret-help": "پبلک کلائنٹ کے لیے خالی چھوڑ دیں۔",
+      scopes: "اسکوپس",
+      "button-label": "لاگ ان بٹن کا متن",
+      "default-role": "نئے صارفین کا کردار",
+      "auto-provision": "پہلے سائن ان پر اکاؤنٹ بنائیں",
+      "link-by-email": "موجودہ صارفین کو تصدیق شدہ ای میل سے جوڑیں",
+      "link-by-email-help":
+        "جس صارف کا یوزرنیم فراہم کنندہ کی تصدیق شدہ ای میل ہو، وہ اپنے موجودہ اکاؤنٹ میں سائن ان ہوتا ہے۔",
+      saved: "سنگل سائن آن کی ترتیبات محفوظ ہو گئیں۔",
+      copied: "کلپ بورڈ پر کاپی ہو گیا۔",
+    },
     title: "سیکیورٹی",
     multiuser: {
       title: "ملٹی یوزر موڈ",

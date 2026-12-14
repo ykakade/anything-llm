@@ -30,6 +30,13 @@ export default {
     login: () => {
       return "/sso/simple";
     },
+    oidc: () => {
+      return `${API_BASE}/sso/oidc/login`;
+    },
+    oidcCallback: () => {
+      const base = new URL(API_BASE, window.location.origin);
+      return `${base.href.replace(/\/$/, "")}/sso/oidc/callback`;
+    },
   },
   onboarding: {
     home: () => {

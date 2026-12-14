@@ -117,6 +117,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "või",
       welcome: "Tere tulemast",
       "placeholder-username": "Kasutajanimi",
       "placeholder-password": "Parool",
@@ -1708,6 +1709,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Ühekordne sisselogimine (OIDC)",
+      active: "Aktiivne",
+      description:
+        "Luba kasutajatel sisse logida OpenID Connecti teenusepakkujaga, nagu Microsoft Entra ID, Keycloak, Authentik, Okta või Google.",
+      "redirect-uri": "Ümbersuunamise URI",
+      "redirect-uri-help":
+        "Lisa see URL oma teenusepakkuja juures kliendi lubatud ümbersuunamise URI-de hulka.",
+      issuer: "Väljastaja URL",
+      "client-id": "Kliendi ID",
+      "client-secret": "Kliendi saladus",
+      "client-secret-help": "Avaliku kliendi puhul jäta tühjaks.",
+      scopes: "Ulatused",
+      "button-label": "Sisselogimisnupu tekst",
+      "default-role": "Uute kasutajate roll",
+      "auto-provision": "Loo konto esimesel sisselogimisel",
+      "link-by-email": "Seo olemasolevad kasutajad kinnitatud e-posti järgi",
+      "link-by-email-help":
+        "Kasutaja, kelle kasutajanimi on teenusepakkuja kinnitatud e-post, logib sisse oma olemasolevale kontole.",
+      saved: "Ühekordse sisselogimise seaded salvestatud.",
+      copied: "Kopeeritud lõikelauale.",
+    },
     title: "Turvalisus",
     multiuser: {
       title: "Mitme kasutaja režiim",

@@ -648,6 +648,11 @@ const SystemSettings = {
       SimpleSSONoLoginRedirect: this.simpleSSO.noLoginRedirect(),
 
       // --------------------------------------------------------
+      // OpenID Connect (OIDC) Settings
+      // --------------------------------------------------------
+      ...this.oidcSettings(),
+
+      // --------------------------------------------------------
       // Agent Skill Settings
       // --------------------------------------------------------
       AgentSkillMaxToolCalls: AIbitat.defaultMaxToolCalls(),
@@ -1148,6 +1153,28 @@ const SystemSettings = {
       console.error(error.message);
       return { connectionKey: null };
     }
+  },
+
+  /**
+   * OIDC settings as shown on the login page and in the admin settings. The
+   * client secret is never returned, only whether one is set.
+   * @returns {Object}
+   */
+  oidcSettings: function () {
+    const { oidcConfig, oidcEnabled } = require("../utils/OIDC");
+    const config = oidcConfig();
+    return {
+      OIDCEnabled: oidcEnabled(),
+      OIDCButtonLabel: config.buttonLabel,
+      OIDCIssuer: process.env.OIDC_ISSUER || null,
+      OIDCClientId: config.clientId,
+      OIDCClientSecret: !!config.clientSecret,
+      OIDCScopes: config.scopes,
+      OIDCDefaultRole: config.defaultRole,
+      OIDCAutoProvision: config.autoProvision,
+      OIDCLinkByEmail: config.linkByEmail,
+      OIDCRedirectUri: config.redirectUri,
+    };
   },
 
   simpleSSO: {

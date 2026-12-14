@@ -100,6 +100,7 @@ model users {
   workspace_parsed_files       workspace_parsed_files[]
   memories                     memories[]
   workspace_chat_summaries     workspace_chat_summaries[]
+  sso_identities               user_sso_identities[]
 }
 
 model recovery_codes {
@@ -535,4 +536,18 @@ model model_router_rules {
   @@unique([router_id, title])
   @@index([router_id])
   @@index([router_id, enabled, priority])
+}
+// Links a user to the identity an OpenID Connect provider asserts for them.
+// The issuer + subject pair is the only stable identifier a provider gives.
+model user_sso_identities {
+  id          Int       @id @default(autoincrement())
+  userId      Int       @map("user_id")
+  issuer      String
+  subject     String
+  createdAt   DateTime  @default(now()) @map("created_at")
+  lastLoginAt DateTime? @map("last_login_at")
+  user        users     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([issuer, subject])
+  @@index([userId])
 }

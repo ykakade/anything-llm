@@ -125,6 +125,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "eller",
       welcome: "Välkommen",
       "placeholder-username": "Användarnamn",
       "placeholder-password": "Lösenord",
@@ -1412,6 +1413,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Enkel inloggning (OIDC)",
+      active: "Aktiv",
+      description:
+        "Låt användare logga in med en OpenID Connect-leverantör som Microsoft Entra ID, Keycloak, Authentik, Okta eller Google.",
+      "redirect-uri": "Omdirigerings-URI",
+      "redirect-uri-help":
+        "Lägg till denna URL bland klientens tillåtna omdirigerings-URI:er hos din leverantör.",
+      issuer: "Utfärdar-URL",
+      "client-id": "Klient-ID",
+      "client-secret": "Klienthemlighet",
+      "client-secret-help": "Lämna tomt för en publik klient.",
+      scopes: "Scopes",
+      "button-label": "Text på inloggningsknappen",
+      "default-role": "Roll för nya användare",
+      "auto-provision": "Skapa ett konto vid första inloggningen",
+      "link-by-email": "Koppla befintliga användare via verifierad e-post",
+      "link-by-email-help":
+        "En användare vars användarnamn är den e-post leverantören verifierat loggar in på sitt befintliga konto.",
+      saved: "Inställningar för enkel inloggning sparade.",
+      copied: "Kopierat till urklipp.",
+    },
     title: "Säkerhet",
     multiuser: {
       title: "Fleranvändarläge",

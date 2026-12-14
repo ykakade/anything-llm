@@ -126,6 +126,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "vagy",
       welcome: "Üdvözöljük",
       "placeholder-username": "Felhasználónév",
       "placeholder-password": "Jelszó",
@@ -1421,6 +1422,29 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Egyszeri bejelentkezés (OIDC)",
+      active: "Aktív",
+      description:
+        "Engedd, hogy a felhasználók OpenID Connect szolgáltatóval jelentkezzenek be, például Microsoft Entra ID, Keycloak, Authentik, Okta vagy Google.",
+      "redirect-uri": "Átirányítási URI",
+      "redirect-uri-help":
+        "Add hozzá ezt az URL-t a kliens engedélyezett átirányítási URI-jaihoz a szolgáltatónál.",
+      issuer: "Kibocsátó URL",
+      "client-id": "Kliensazonosító",
+      "client-secret": "Klienstitok",
+      "client-secret-help": "Nyilvános kliens esetén hagyd üresen.",
+      scopes: "Hatókörök",
+      "button-label": "Bejelentkezés gomb szövege",
+      "default-role": "Új felhasználók szerepköre",
+      "auto-provision": "Fiók létrehozása az első bejelentkezéskor",
+      "link-by-email":
+        "Meglévő felhasználók összekapcsolása ellenőrzött e-maillel",
+      "link-by-email-help":
+        "Az a felhasználó, akinek a felhasználóneve a szolgáltató által ellenőrzött e-mail, a meglévő fiókjába jelentkezik be.",
+      saved: "Az egyszeri bejelentkezés beállításai mentve.",
+      copied: "Vágólapra másolva.",
+    },
     title: "Biztonság",
     multiuser: {
       title: "Többfelhasználós mód",

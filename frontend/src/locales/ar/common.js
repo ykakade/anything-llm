@@ -116,6 +116,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "أو",
       welcome: "مرحبا في",
       "placeholder-username": "اسم المستعمِل",
       "placeholder-password": "كلمة المرور",
@@ -1727,6 +1728,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "تسجيل الدخول الموحد (OIDC)",
+      active: "مفعّل",
+      description:
+        "اسمح للمستخدمين بتسجيل الدخول عبر موفر OpenID Connect مثل Microsoft Entra ID أو Keycloak أو Authentik أو Okta أو Google.",
+      "redirect-uri": "عنوان URI لإعادة التوجيه",
+      "redirect-uri-help":
+        "أضف هذا الرابط إلى عناوين إعادة التوجيه المسموح بها للعميل لدى الموفر.",
+      issuer: "عنوان URL للجهة المصدرة",
+      "client-id": "معرّف العميل",
+      "client-secret": "سر العميل",
+      "client-secret-help": "اتركه فارغًا للعميل العام.",
+      scopes: "النطاقات",
+      "button-label": "نص زر تسجيل الدخول",
+      "default-role": "دور المستخدمين الجدد",
+      "auto-provision": "إنشاء حساب عند أول تسجيل دخول",
+      "link-by-email": "ربط المستخدمين الحاليين بالبريد الإلكتروني الموثق",
+      "link-by-email-help":
+        "المستخدم الذي يكون اسم المستخدم الخاص به هو البريد الإلكتروني الموثق من الموفر يسجل الدخول إلى حسابه الحالي.",
+      saved: "تم حفظ إعدادات تسجيل الدخول الموحد.",
+      copied: "تم النسخ إلى الحافظة.",
+    },
     title: "حماية",
     multiuser: {
       title: "وضعية المستعملين المتعددين",

@@ -295,6 +295,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "or",
       welcome: "Welcome",
       "placeholder-username": "Username",
       "placeholder-password": "Password",
@@ -1579,6 +1580,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Single Sign-On (OIDC)",
+      active: "Active",
+      description:
+        "Let users sign in with an OpenID Connect provider such as Microsoft Entra ID, Keycloak, Authentik, Okta or Google.",
+      "redirect-uri": "Redirect URI",
+      "redirect-uri-help":
+        "Add this URL to the allowed redirect URIs of the client in your provider.",
+      issuer: "Issuer URL",
+      "client-id": "Client ID",
+      "client-secret": "Client secret",
+      "client-secret-help": "Leave empty for a public client.",
+      scopes: "Scopes",
+      "button-label": "Login button text",
+      "default-role": "Role for new users",
+      "auto-provision": "Create an account on first sign in",
+      "link-by-email": "Link existing users by verified email",
+      "link-by-email-help":
+        "A user whose username is the verified email from the provider signs in to their existing account.",
+      saved: "Single Sign-On settings saved.",
+      copied: "Copied to clipboard.",
+    },
     title: "Security",
     multiuser: {
       title: "Multi-User Mode",

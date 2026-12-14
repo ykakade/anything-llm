@@ -637,6 +637,45 @@ const KEY_MAPPING = {
     ],
   },
 
+  // OpenID Connect (OIDC) sign in for multi-user mode
+  OIDCIssuer: {
+    envKey: "OIDC_ISSUER",
+    checks: [validOIDCIssuer],
+    postUpdate: [resetOIDCCache],
+  },
+  OIDCClientId: {
+    envKey: "OIDC_CLIENT_ID",
+    checks: [],
+  },
+  OIDCClientSecret: {
+    envKey: "OIDC_CLIENT_SECRET",
+    checks: [],
+  },
+  OIDCScopes: {
+    envKey: "OIDC_SCOPES",
+    checks: [],
+  },
+  OIDCButtonLabel: {
+    envKey: "OIDC_BUTTON_LABEL",
+    checks: [],
+  },
+  OIDCDefaultRole: {
+    envKey: "OIDC_DEFAULT_ROLE",
+    checks: [validOIDCDefaultRole],
+  },
+  OIDCAutoProvision: {
+    envKey: "OIDC_AUTO_PROVISION",
+    checks: [isBooleanString],
+  },
+  OIDCLinkByEmail: {
+    envKey: "OIDC_LINK_BY_EMAIL",
+    checks: [isBooleanString],
+  },
+  OIDCRedirectUri: {
+    envKey: "OIDC_REDIRECT_URI",
+    checks: [validOptionalHttpURL],
+  },
+
   // Agent Integration ENVs
   AgentSerpApiKey: {
     envKey: "AGENT_SERPAPI_API_KEY",
@@ -1164,6 +1203,51 @@ function isValidURL(input = "") {
   } catch {
     return "URL is not a valid URL.";
   }
+}
+
+function validOptionalHttpURL(input = "") {
+  if (!input) return null;
+  try {
+    const { protocol } = new URL(input);
+    if (!["http:", "https:"].includes(protocol))
+      return "URL must start with http:// or https://";
+    return null;
+  } catch {
+    return "URL is not a valid URL.";
+  }
+}
+
+function validOIDCIssuer(input = "") {
+  const error = validOptionalHttpURL(input);
+  return error ? `OIDC issuer: ${error}` : null;
+}
+
+function isBooleanString(input = "") {
+  if (!input) return null;
+  return ["true", "false"].includes(String(input))
+    ? null
+    : "Value must be true or false.";
+}
+
+/**
+ * New SSO users may get any existing role except admin, so a misconfigured
+ * provider can never hand out admin accounts.
+ */
+async function validOIDCDefaultRole(input = "") {
+  if (!input) return null;
+  if (input === "admin")
+    return "New SSO users cannot be given the admin role by default.";
+  try {
+    const { User } = require("../../models/user");
+    await User.validRole(input);
+    return null;
+  } catch (e) {
+    return e.message;
+  }
+}
+
+function resetOIDCCache() {
+  require("../OIDC").resetOIDCCache();
 }
 
 function validOpenAIKey(input = "") {

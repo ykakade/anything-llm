@@ -114,6 +114,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "或",
       welcome: "歡迎使用",
       "placeholder-username": "使用者名稱",
       "placeholder-password": "密碼",
@@ -1641,6 +1642,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "單一登入 (OIDC)",
+      active: "已啟用",
+      description:
+        "允許使用者透過 OpenID Connect 提供者登入,例如 Microsoft Entra ID、Keycloak、Authentik、Okta 或 Google。",
+      "redirect-uri": "重新導向 URI",
+      "redirect-uri-help":
+        "請將此 URL 加入提供者中該用戶端允許的重新導向 URI。",
+      issuer: "簽發者 URL",
+      "client-id": "用戶端 ID",
+      "client-secret": "用戶端密鑰",
+      "client-secret-help": "公開用戶端請留空。",
+      scopes: "範圍",
+      "button-label": "登入按鈕文字",
+      "default-role": "新使用者角色",
+      "auto-provision": "首次登入時建立帳號",
+      "link-by-email": "透過已驗證電子郵件連結現有使用者",
+      "link-by-email-help":
+        "使用者名稱與提供者已驗證電子郵件相同的使用者,將登入其現有帳號。",
+      saved: "單一登入設定已儲存。",
+      copied: "已複製到剪貼簿。",
+    },
     title: "安全性設定",
     multiuser: {
       title: "多使用者模式",

@@ -125,6 +125,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "o",
       welcome: "Benvingut",
       "placeholder-username": "Nom d'usuari",
       "placeholder-password": "Contrasenya",
@@ -1249,6 +1250,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Inici de sessió únic (OIDC)",
+      active: "Actiu",
+      description:
+        "Permet als usuaris iniciar sessió amb un proveïdor OpenID Connect com Microsoft Entra ID, Keycloak, Authentik, Okta o Google.",
+      "redirect-uri": "URI de redirecció",
+      "redirect-uri-help":
+        "Afegeix aquesta URL a les URI de redirecció permeses del client al teu proveïdor.",
+      issuer: "URL de l'emissor",
+      "client-id": "ID de client",
+      "client-secret": "Secret de client",
+      "client-secret-help": "Deixa-ho buit per a un client públic.",
+      scopes: "Àmbits",
+      "button-label": "Text del botó d'inici de sessió",
+      "default-role": "Rol per als usuaris nous",
+      "auto-provision": "Crea un compte en el primer inici de sessió",
+      "link-by-email": "Vincula usuaris existents per correu verificat",
+      "link-by-email-help":
+        "Un usuari el nom del qual és el correu verificat pel proveïdor inicia sessió al seu compte existent.",
+      saved: "S'ha desat la configuració de l'inici de sessió únic.",
+      copied: "S'ha copiat al porta-retalls.",
+    },
     title: "Seguretat",
     multiuser: {
       title: "Mode multiusuari",

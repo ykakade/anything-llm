@@ -116,6 +116,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "또는",
       welcome: "웰컴!",
       "placeholder-username": "사용자 이름",
       "placeholder-password": "비밀번호",
@@ -1713,6 +1714,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "싱글 사인온 (OIDC)",
+      active: "활성",
+      description:
+        "Microsoft Entra ID, Keycloak, Authentik, Okta, Google 같은 OpenID Connect 공급자로 로그인할 수 있게 합니다.",
+      "redirect-uri": "리디렉션 URI",
+      "redirect-uri-help":
+        "공급자의 클라이언트 허용 리디렉션 URI에 이 URL을 추가하세요.",
+      issuer: "발급자 URL",
+      "client-id": "클라이언트 ID",
+      "client-secret": "클라이언트 시크릿",
+      "client-secret-help": "공개 클라이언트는 비워 두세요.",
+      scopes: "스코프",
+      "button-label": "로그인 버튼 텍스트",
+      "default-role": "신규 사용자 역할",
+      "auto-provision": "첫 로그인 시 계정 생성",
+      "link-by-email": "확인된 이메일로 기존 사용자 연결",
+      "link-by-email-help":
+        "사용자 이름이 공급자가 확인한 이메일인 사용자는 기존 계정으로 로그인합니다.",
+      saved: "싱글 사인온 설정이 저장되었습니다.",
+      copied: "클립보드에 복사되었습니다.",
+    },
     title: "보안",
     multiuser: {
       title: "다중 사용자 모드",

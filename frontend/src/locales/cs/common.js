@@ -125,6 +125,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "nebo",
       welcome: "Vítejte v",
       "placeholder-username": "Uživatelské jméno",
       "placeholder-password": "Heslo",
@@ -1161,6 +1162,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Jednotné přihlášení (OIDC)",
+      active: "Aktivní",
+      description:
+        "Umožněte uživatelům přihlášení přes poskytovatele OpenID Connect, jako je Microsoft Entra ID, Keycloak, Authentik, Okta nebo Google.",
+      "redirect-uri": "URI přesměrování",
+      "redirect-uri-help":
+        "Přidejte tuto URL mezi povolené URI přesměrování klienta u vašeho poskytovatele.",
+      issuer: "URL vydavatele",
+      "client-id": "ID klienta",
+      "client-secret": "Tajný klíč klienta",
+      "client-secret-help": "Pro veřejného klienta ponechte prázdné.",
+      scopes: "Rozsahy",
+      "button-label": "Text tlačítka přihlášení",
+      "default-role": "Role nových uživatelů",
+      "auto-provision": "Vytvořit účet při prvním přihlášení",
+      "link-by-email": "Propojit existující uživatele podle ověřeného e-mailu",
+      "link-by-email-help":
+        "Uživatel, jehož uživatelské jméno je ověřený e-mail od poskytovatele, se přihlásí ke svému existujícímu účtu.",
+      saved: "Nastavení jednotného přihlášení bylo uloženo.",
+      copied: "Zkopírováno do schránky.",
+    },
     title: "Zabezpečení",
     multiuser: {
       title: "Režim více uživatelů",

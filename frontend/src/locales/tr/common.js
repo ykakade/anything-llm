@@ -118,6 +118,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "veya",
       welcome: "Hoş geldiniz",
       "placeholder-username": "Kullanıcı Adı",
       "placeholder-password": "Şifre",
@@ -1762,6 +1763,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Çoklu Oturum Açma (OIDC)",
+      active: "Etkin",
+      description:
+        "Kullanıcıların Microsoft Entra ID, Keycloak, Authentik, Okta veya Google gibi bir OpenID Connect sağlayıcısıyla giriş yapmasına izin verin.",
+      "redirect-uri": "Yönlendirme URI'si",
+      "redirect-uri-help":
+        "Bu URL'yi sağlayıcınızdaki istemcinin izin verilen yönlendirme URI'lerine ekleyin.",
+      issuer: "Yayıncı URL'si",
+      "client-id": "İstemci Kimliği",
+      "client-secret": "İstemci gizli anahtarı",
+      "client-secret-help": "Genel istemci için boş bırakın.",
+      scopes: "Kapsamlar",
+      "button-label": "Giriş düğmesi metni",
+      "default-role": "Yeni kullanıcıların rolü",
+      "auto-provision": "İlk girişte hesap oluştur",
+      "link-by-email": "Mevcut kullanıcıları doğrulanmış e-postayla bağla",
+      "link-by-email-help":
+        "Kullanıcı adı sağlayıcının doğruladığı e-posta olan kullanıcı, mevcut hesabına giriş yapar.",
+      saved: "Çoklu oturum açma ayarları kaydedildi.",
+      copied: "Panoya kopyalandı.",
+    },
     title: "Güvenlik",
     multiuser: {
       title: "Çoklu Kullanıcı Modu",

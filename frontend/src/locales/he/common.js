@@ -115,6 +115,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "או",
       welcome: "ברוכים הבאים ל",
       "placeholder-username": "שם משתמש",
       "placeholder-password": "סיסמה",
@@ -1693,6 +1694,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "כניסה יחידה (OIDC)",
+      active: "פעיל",
+      description:
+        "אפשרו למשתמשים להתחבר באמצעות ספק OpenID Connect כמו Microsoft Entra ID,‏ Keycloak,‏ Authentik,‏ Okta או Google.",
+      "redirect-uri": "כתובת הפניה (Redirect URI)",
+      "redirect-uri-help":
+        "הוסיפו כתובת זו לכתובות ההפניה המותרות של הלקוח אצל הספק.",
+      issuer: "כתובת המנפיק",
+      "client-id": "מזהה לקוח",
+      "client-secret": "סוד לקוח",
+      "client-secret-help": "השאירו ריק עבור לקוח ציבורי.",
+      scopes: "היקפים",
+      "button-label": "טקסט כפתור הכניסה",
+      "default-role": "תפקיד למשתמשים חדשים",
+      "auto-provision": "יצירת חשבון בכניסה הראשונה",
+      "link-by-email": "קישור משתמשים קיימים לפי דוא״ל מאומת",
+      "link-by-email-help":
+        "משתמש ששם המשתמש שלו הוא הדוא״ל המאומת מהספק נכנס לחשבון הקיים שלו.",
+      saved: "הגדרות הכניסה היחידה נשמרו.",
+      copied: "הועתק ללוח.",
+    },
     title: "אבטחה",
     multiuser: {
       title: "מצב ריבוי משתמשים",

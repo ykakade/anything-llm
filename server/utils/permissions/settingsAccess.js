@@ -57,7 +57,7 @@ const SYSTEM_SETTINGS_PERMISSIONS = Object.freeze([
   ...new Set(Object.values(SYSTEM_SETTING_PERMISSIONS)),
 ]);
 
-/** Environment keys only an admin may change: they control sign in and telemetry. */
+/** Environment keys only an admin may change: they control sign in and telemetry. OIDC keys are admin only too. */
 const ADMIN_ONLY_ENV_KEYS = ["AuthToken", "JWTSecret", "DisableTelemetry"];
 
 /**
@@ -69,6 +69,8 @@ const ADMIN_ONLY_ENV_KEYS = ["AuthToken", "JWTSecret", "DisableTelemetry"];
  */
 function envKeyPermission(key) {
   if (ADMIN_ONLY_ENV_KEYS.includes(key)) return null;
+  // OIDC settings decide who can sign in and with which role.
+  if (String(key).startsWith("OIDC")) return null;
   if (String(key).startsWith("Agent")) return PERMISSIONS.agentSkillsManage;
   return PERMISSIONS.aiProvidersManage;
 }

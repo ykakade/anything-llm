@@ -125,6 +125,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "ili",
       welcome: "Dobrodošli",
       "placeholder-username": "Korisničko ime",
       "placeholder-password": "Lozinka",
@@ -1408,6 +1409,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Jedinstvena prijava (OIDC)",
+      active: "Aktivno",
+      description:
+        "Omogućite korisnicima prijavu putem OpenID Connect pružatelja kao što su Microsoft Entra ID, Keycloak, Authentik, Okta ili Google.",
+      "redirect-uri": "URI preusmjeravanja",
+      "redirect-uri-help":
+        "Dodajte ovaj URL u dopuštene URI-je preusmjeravanja klijenta kod svog pružatelja.",
+      issuer: "URL izdavatelja",
+      "client-id": "ID klijenta",
+      "client-secret": "Tajna klijenta",
+      "client-secret-help": "Ostavite prazno za javnog klijenta.",
+      scopes: "Opsezi",
+      "button-label": "Tekst gumba za prijavu",
+      "default-role": "Uloga za nove korisnike",
+      "auto-provision": "Stvori račun pri prvoj prijavi",
+      "link-by-email": "Poveži postojeće korisnike putem potvrđene e-pošte",
+      "link-by-email-help":
+        "Korisnik čije je korisničko ime e-pošta koju je potvrdio pružatelj prijavljuje se u svoj postojeći račun.",
+      saved: "Postavke jedinstvene prijave spremljene.",
+      copied: "Kopirano u međuspremnik.",
+    },
     title: "Sigurnost",
     multiuser: {
       title: "Način s više korisnika",

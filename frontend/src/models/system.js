@@ -823,14 +823,17 @@ const System = {
   },
 
   /**
-   * Validates a temporary auth token and logs in the user if the token is valid.
-   * @param {string} publicToken - the token to validate against
+   * Exchanges the single-use token handed out after an SSO sign in for a
+   * session token.
+   * @param {"simple" | "oidc"} provider - Simple SSO or OIDC sign in.
+   * @param {string} publicToken - The token to validate.
    * @returns {Promise<{valid: boolean, user: import("@prisma/client").users | null, token: string | null, message: string | null}>}
    */
-  simpleSSOLogin: async function (publicToken) {
-    return fetch(`${API_BASE}/request-token/sso/simple?token=${publicToken}`, {
-      method: "GET",
-    })
+  temporaryTokenLogin: async function (provider, publicToken) {
+    return fetch(
+      `${API_BASE}/request-token/sso/${provider}?token=${encodeURIComponent(publicToken)}`,
+      { method: "GET" }
+    )
       .then(async (res) => {
         if (!res.ok) {
           const text = await res.text();

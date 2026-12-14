@@ -124,6 +124,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "या",
       welcome: "स्वागत है",
       "placeholder-username": "यूज़रनेम",
       "placeholder-password": "पासवर्ड",
@@ -1390,6 +1391,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "सिंगल साइन-ऑन (OIDC)",
+      active: "सक्रिय",
+      description:
+        "उपयोगकर्ताओं को Microsoft Entra ID, Keycloak, Authentik, Okta या Google जैसे OpenID Connect प्रदाता से साइन इन करने दें।",
+      "redirect-uri": "रीडायरेक्ट URI",
+      "redirect-uri-help":
+        "इस URL को अपने प्रदाता में क्लाइंट के अनुमत रीडायरेक्ट URI में जोड़ें।",
+      issuer: "जारीकर्ता URL",
+      "client-id": "क्लाइंट ID",
+      "client-secret": "क्लाइंट सीक्रेट",
+      "client-secret-help": "सार्वजनिक क्लाइंट के लिए खाली छोड़ें।",
+      scopes: "स्कोप",
+      "button-label": "लॉगिन बटन का टेक्स्ट",
+      "default-role": "नए उपयोगकर्ताओं की भूमिका",
+      "auto-provision": "पहले साइन इन पर खाता बनाएँ",
+      "link-by-email": "मौजूदा उपयोगकर्ताओं को सत्यापित ईमेल से जोड़ें",
+      "link-by-email-help":
+        "जिस उपयोगकर्ता का यूज़रनेम प्रदाता का सत्यापित ईमेल है, वह अपने मौजूदा खाते में साइन इन करता है।",
+      saved: "सिंगल साइन-ऑन सेटिंग्स सहेजी गईं।",
+      copied: "क्लिपबोर्ड पर कॉपी किया गया।",
+    },
     title: "सुरक्षा",
     multiuser: {
       title: "बहु-उपयोगकर्ता मोड",

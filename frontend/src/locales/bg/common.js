@@ -125,6 +125,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "или",
       welcome: "Добре дошли",
       "placeholder-username": "Потребителско име",
       "placeholder-password": "Парола",
@@ -1429,6 +1430,29 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Единен вход (OIDC)",
+      active: "Активен",
+      description:
+        "Позволете на потребителите да влизат чрез OpenID Connect доставчик като Microsoft Entra ID, Keycloak, Authentik, Okta или Google.",
+      "redirect-uri": "URI за пренасочване",
+      "redirect-uri-help":
+        "Добавете този URL към разрешените URI за пренасочване на клиента при вашия доставчик.",
+      issuer: "URL на издателя",
+      "client-id": "ID на клиента",
+      "client-secret": "Тайна на клиента",
+      "client-secret-help": "Оставете празно за публичен клиент.",
+      scopes: "Обхвати",
+      "button-label": "Текст на бутона за вход",
+      "default-role": "Роля за нови потребители",
+      "auto-provision": "Създаване на акаунт при първи вход",
+      "link-by-email":
+        "Свързване на съществуващи потребители по потвърден имейл",
+      "link-by-email-help":
+        "Потребител, чието потребителско име е потвърденият имейл от доставчика, влиза в съществуващия си акаунт.",
+      saved: "Настройките за единен вход са запазени.",
+      copied: "Копирано в клипборда.",
+    },
     title: "Сигурност",
     multiuser: {
       title: "Многопотребителски режим",

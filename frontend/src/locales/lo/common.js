@@ -125,6 +125,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "ຫຼື",
       welcome: "ຍິນດີຕ້ອນຮັບ",
       "placeholder-username": "ຊື່ຜູ້ໃຊ້",
       "placeholder-password": "ລະຫັດຜ່ານ",
@@ -1343,6 +1344,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "ການເຂົ້າສູ່ລະບົບດຽວ (OIDC)",
+      active: "ເປີດໃຊ້ງານ",
+      description:
+        "ອະນຸຍາດໃຫ້ຜູ້ໃຊ້ເຂົ້າສູ່ລະບົບດ້ວຍຜູ້ໃຫ້ບໍລິການ OpenID Connect ເຊັ່ນ Microsoft Entra ID, Keycloak, Authentik, Okta ຫຼື Google.",
+      "redirect-uri": "URI ປ່ຽນເສັ້ນທາງ",
+      "redirect-uri-help":
+        "ເພີ່ມ URL ນີ້ໃສ່ URI ປ່ຽນເສັ້ນທາງທີ່ອະນຸຍາດຂອງໄຄລເອັນໃນຜູ້ໃຫ້ບໍລິການຂອງທ່ານ.",
+      issuer: "URL ຜູ້ອອກ",
+      "client-id": "ID ໄຄລເອັນ",
+      "client-secret": "ລະຫັດລັບໄຄລເອັນ",
+      "client-secret-help": "ປ່ອຍຫວ່າງໄວ້ສຳລັບໄຄລເອັນສາທາລະນະ.",
+      scopes: "ຂອບເຂດ",
+      "button-label": "ຂໍ້ຄວາມປຸ່ມເຂົ້າສູ່ລະບົບ",
+      "default-role": "ບົດບາດສຳລັບຜູ້ໃຊ້ໃໝ່",
+      "auto-provision": "ສ້າງບັນຊີເມື່ອເຂົ້າສູ່ລະບົບຄັ້ງທຳອິດ",
+      "link-by-email": "ເຊື່ອມຜູ້ໃຊ້ທີ່ມີຢູ່ດ້ວຍອີເມວທີ່ຢືນຢັນແລ້ວ",
+      "link-by-email-help":
+        "ຜູ້ໃຊ້ທີ່ຊື່ຜູ້ໃຊ້ເປັນອີເມວທີ່ຜູ້ໃຫ້ບໍລິການຢືນຢັນແລ້ວ ຈະເຂົ້າສູ່ບັນຊີທີ່ມີຢູ່ຂອງຕົນ.",
+      saved: "ບັນທຶກການຕັ້ງຄ່າການເຂົ້າສູ່ລະບົບດຽວແລ້ວ.",
+      copied: "ສຳເນົາໃສ່ຄລິບບອດແລ້ວ.",
+    },
     title: "ຄວາມປອດໄພ",
     multiuser: {
       title: "ໂໝດຫຼາຍຜູ້ໃຊ້ (Multi-User Mode)",

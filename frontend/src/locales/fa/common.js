@@ -119,6 +119,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "یا",
       welcome: "خوش آمدید به",
       "placeholder-username": "نام کاربری",
       "placeholder-password": "رمز عبور",
@@ -1740,6 +1741,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "ورود یکپارچه (OIDC)",
+      active: "فعال",
+      description:
+        "به کاربران اجازه دهید با یک ارائه‌دهنده OpenID Connect مانند Microsoft Entra ID، Keycloak، Authentik، Okta یا Google وارد شوند.",
+      "redirect-uri": "نشانی بازگشت (Redirect URI)",
+      "redirect-uri-help":
+        "این نشانی را به نشانی‌های بازگشت مجاز کلاینت در ارائه‌دهنده خود اضافه کنید.",
+      issuer: "نشانی صادرکننده",
+      "client-id": "شناسه کلاینت",
+      "client-secret": "رمز کلاینت",
+      "client-secret-help": "برای کلاینت عمومی خالی بگذارید.",
+      scopes: "دامنه‌ها",
+      "button-label": "متن دکمه ورود",
+      "default-role": "نقش کاربران جدید",
+      "auto-provision": "ایجاد حساب در اولین ورود",
+      "link-by-email": "اتصال کاربران موجود با ایمیل تأییدشده",
+      "link-by-email-help":
+        "کاربری که نام کاربری‌اش ایمیل تأییدشده از ارائه‌دهنده است، وارد حساب موجود خود می‌شود.",
+      saved: "تنظیمات ورود یکپارچه ذخیره شد.",
+      copied: "در کلیپ‌بورد کپی شد.",
+    },
     title: "امنیت",
     multiuser: {
       title: "حالت چند کاربره",

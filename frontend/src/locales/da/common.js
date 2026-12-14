@@ -119,6 +119,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "eller",
       welcome: "Velkommen til",
       "placeholder-username": "Brugernavn",
       "placeholder-password": "Adgangskode",
@@ -1752,6 +1753,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Single Sign-On (OIDC)",
+      active: "Aktiv",
+      description:
+        "Lad brugere logge ind med en OpenID Connect-udbyder som Microsoft Entra ID, Keycloak, Authentik, Okta eller Google.",
+      "redirect-uri": "Omdirigerings-URI",
+      "redirect-uri-help":
+        "Tilføj denne URL til klientens tilladte omdirigerings-URI'er hos din udbyder.",
+      issuer: "Udsteder-URL",
+      "client-id": "Klient-ID",
+      "client-secret": "Klienthemmelighed",
+      "client-secret-help": "Lad stå tomt for en offentlig klient.",
+      scopes: "Scopes",
+      "button-label": "Tekst på login-knap",
+      "default-role": "Rolle for nye brugere",
+      "auto-provision": "Opret en konto ved første login",
+      "link-by-email": "Knyt eksisterende brugere via bekræftet e-mail",
+      "link-by-email-help":
+        "En bruger, hvis brugernavn er den bekræftede e-mail fra udbyderen, logger ind på sin eksisterende konto.",
+      saved: "Indstillinger for Single Sign-On er gemt.",
+      copied: "Kopieret til udklipsholder.",
+    },
     title: "Sikkerhed",
     multiuser: {
       title: "Multi-brugertilstand",

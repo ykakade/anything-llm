@@ -117,6 +117,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "vai",
       welcome: "Laipni lūgti",
       "placeholder-username": "Lietotājvārds",
       "placeholder-password": "Parole",
@@ -1763,6 +1764,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Vienotā pierakstīšanās (OIDC)",
+      active: "Aktīvs",
+      description:
+        "Ļaujiet lietotājiem pierakstīties ar OpenID Connect nodrošinātāju, piemēram, Microsoft Entra ID, Keycloak, Authentik, Okta vai Google.",
+      "redirect-uri": "Pāradresācijas URI",
+      "redirect-uri-help":
+        "Pievienojiet šo URL klienta atļautajiem pāradresācijas URI pie sava nodrošinātāja.",
+      issuer: "Izdevēja URL",
+      "client-id": "Klienta ID",
+      "client-secret": "Klienta noslēpums",
+      "client-secret-help": "Publiskam klientam atstājiet tukšu.",
+      scopes: "Tvērumi",
+      "button-label": "Pierakstīšanās pogas teksts",
+      "default-role": "Loma jauniem lietotājiem",
+      "auto-provision": "Izveidot kontu pirmajā pierakstīšanās reizē",
+      "link-by-email": "Sasaistīt esošos lietotājus pēc verificēta e-pasta",
+      "link-by-email-help":
+        "Lietotājs, kura lietotājvārds ir nodrošinātāja verificētais e-pasts, pierakstās savā esošajā kontā.",
+      saved: "Vienotās pierakstīšanās iestatījumi saglabāti.",
+      copied: "Nokopēts starpliktuvē.",
+    },
     title: "Drošība",
     multiuser: {
       title: "Vairāklietotāju režīms",

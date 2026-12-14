@@ -37,6 +37,10 @@ const router = createBrowserRouter([
         element: <SimpleSSOPassthrough />,
       },
       {
+        path: "/sso/oidc",
+        element: <SimpleSSOPassthrough provider="oidc" />,
+      },
+      {
         path: "/workspace/:slug/settings/:tab",
         lazy: async () => {
           const { default: WorkspaceSettings } = await import(

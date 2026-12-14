@@ -118,6 +118,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "o",
       welcome: "Bienvenido a",
       "placeholder-username": "Nombre de usuario",
       "placeholder-password": "Contraseña",
@@ -1797,6 +1798,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Inicio de sesión único (OIDC)",
+      active: "Activo",
+      description:
+        "Permite que los usuarios inicien sesión con un proveedor OpenID Connect como Microsoft Entra ID, Keycloak, Authentik, Okta o Google.",
+      "redirect-uri": "URI de redirección",
+      "redirect-uri-help":
+        "Añade esta URL a las URI de redirección permitidas del cliente en tu proveedor.",
+      issuer: "URL del emisor",
+      "client-id": "ID de cliente",
+      "client-secret": "Secreto de cliente",
+      "client-secret-help": "Déjalo vacío para un cliente público.",
+      scopes: "Ámbitos",
+      "button-label": "Texto del botón de inicio de sesión",
+      "default-role": "Rol para usuarios nuevos",
+      "auto-provision": "Crear una cuenta en el primer inicio de sesión",
+      "link-by-email": "Vincular usuarios existentes por correo verificado",
+      "link-by-email-help":
+        "Un usuario cuyo nombre de usuario es el correo verificado por el proveedor inicia sesión en su cuenta existente.",
+      saved: "Configuración de inicio de sesión único guardada.",
+      copied: "Copiado al portapapeles.",
+    },
     title: "Seguridad",
     multiuser: {
       title: "Modo multiusuario",

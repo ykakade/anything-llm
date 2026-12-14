@@ -242,7 +242,14 @@ describe("permissions", () => {
     };
     expect(canUpdateEnvKey(providers, "LLMProvider")).toBe(true);
     expect(canUpdateEnvKey(providers, "AgentSerperApiKey")).toBe(false);
-    for (const key of ["AuthToken", "JWTSecret", "DisableTelemetry"])
+    for (const key of [
+      "AuthToken",
+      "JWTSecret",
+      "DisableTelemetry",
+      "OIDCIssuer",
+      "OIDCClientSecret",
+      "OIDCDefaultRole",
+    ])
       expect(canUpdateEnvKey(providers, key)).toBe(false);
 
     // Admins and single-user mode are not limited.

@@ -114,6 +114,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "或",
       welcome: "欢迎！",
       "placeholder-username": "请输入用户名",
       "placeholder-password": "请输入密码",
@@ -1644,6 +1645,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "单点登录 (OIDC)",
+      active: "已启用",
+      description:
+        "允许用户通过 OpenID Connect 提供商登录,例如 Microsoft Entra ID、Keycloak、Authentik、Okta 或 Google。",
+      "redirect-uri": "重定向 URI",
+      "redirect-uri-help":
+        "请将此 URL 添加到提供商中该客户端允许的重定向 URI。",
+      issuer: "颁发者 URL",
+      "client-id": "客户端 ID",
+      "client-secret": "客户端密钥",
+      "client-secret-help": "公共客户端请留空。",
+      scopes: "范围",
+      "button-label": "登录按钮文字",
+      "default-role": "新用户角色",
+      "auto-provision": "首次登录时创建账户",
+      "link-by-email": "通过已验证邮箱关联现有用户",
+      "link-by-email-help":
+        "用户名与提供商已验证邮箱相同的用户将登录到其现有账户。",
+      saved: "单点登录设置已保存。",
+      copied: "已复制到剪贴板。",
+    },
     title: "用户与安全",
     multiuser: {
       title: "多用户模式",

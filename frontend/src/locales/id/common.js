@@ -126,6 +126,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "atau",
       welcome: "Selamat Datang",
       "placeholder-username": "Nama Pengguna",
       "placeholder-password": "Kata Sandi",
@@ -1403,6 +1404,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Single Sign-On (OIDC)",
+      active: "Aktif",
+      description:
+        "Izinkan pengguna masuk dengan penyedia OpenID Connect seperti Microsoft Entra ID, Keycloak, Authentik, Okta, atau Google.",
+      "redirect-uri": "URI Pengalihan",
+      "redirect-uri-help":
+        "Tambahkan URL ini ke URI pengalihan yang diizinkan untuk klien di penyedia Anda.",
+      issuer: "URL Penerbit",
+      "client-id": "ID Klien",
+      "client-secret": "Rahasia klien",
+      "client-secret-help": "Kosongkan untuk klien publik.",
+      scopes: "Cakupan",
+      "button-label": "Teks tombol masuk",
+      "default-role": "Peran untuk pengguna baru",
+      "auto-provision": "Buat akun saat pertama kali masuk",
+      "link-by-email": "Tautkan pengguna yang ada lewat email terverifikasi",
+      "link-by-email-help":
+        "Pengguna yang nama penggunanya adalah email terverifikasi dari penyedia akan masuk ke akun yang sudah ada.",
+      saved: "Pengaturan Single Sign-On disimpan.",
+      copied: "Disalin ke papan klip.",
+    },
     title: "Keamanan",
     multiuser: {
       title: "Mode Multi-Pengguna",

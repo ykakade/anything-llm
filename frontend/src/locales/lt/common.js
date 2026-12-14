@@ -124,6 +124,7 @@ const TRANSLATIONS = {
   },
   login: {
     "multi-user": {
+      or: "arba",
       welcome: "Sveiki",
       "placeholder-username": "Vartotojo vardas",
       "placeholder-password": "Slaptažodis",
@@ -1163,6 +1164,28 @@ const TRANSLATIONS = {
     },
   },
   security: {
+    oidc: {
+      title: "Bendras prisijungimas (OIDC)",
+      active: "Aktyvus",
+      description:
+        "Leiskite naudotojams prisijungti per OpenID Connect teikėją, pvz., Microsoft Entra ID, Keycloak, Authentik, Okta ar Google.",
+      "redirect-uri": "Peradresavimo URI",
+      "redirect-uri-help":
+        "Pridėkite šį URL prie kliento leidžiamų peradresavimo URI pas savo teikėją.",
+      issuer: "Išdavėjo URL",
+      "client-id": "Kliento ID",
+      "client-secret": "Kliento slaptažodis",
+      "client-secret-help": "Viešam klientui palikite tuščią.",
+      scopes: "Apimtys",
+      "button-label": "Prisijungimo mygtuko tekstas",
+      "default-role": "Naujų naudotojų vaidmuo",
+      "auto-provision": "Sukurti paskyrą pirmą kartą prisijungus",
+      "link-by-email": "Susieti esamus naudotojus pagal patvirtintą el. paštą",
+      "link-by-email-help":
+        "Naudotojas, kurio vardas yra teikėjo patvirtintas el. paštas, prisijungia prie savo esamos paskyros.",
+      saved: "Bendro prisijungimo nustatymai išsaugoti.",
+      copied: "Nukopijuota į iškarpinę.",
+    },
     title: "Saugumas",
     multiuser: {
       title: "Daugiavartotojiškas režimas",
